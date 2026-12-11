@@ -1,0 +1,13 @@
+-r requirements-ai.txt
+torch==2.4.*
+peft==0.13.*
+pyvi==0.1.1
+onnx==1.17.*
+scikit-learn==1.5.*
+seqeval==1.2.2
+jiwer==3.0.*
+sacrebleu==2.4.*
+rouge-score==0.1.2
+librosa==0.10.*
+matplotlib
+seaborn

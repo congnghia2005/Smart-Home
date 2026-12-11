@@ -1,0 +1,15 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+SQLAlchemy==2.0.*
+alembic==1.14.*
+pyodbc==5.2.*
+pydantic==2.10.*
+pydantic-settings==2.6.*
+python-socketio==5.11.*
+paho-mqtt==2.1.*
+PyJWT==2.9.*
+bcrypt==4.0.1
+slowapi==0.1.9
+tzdata
+httpx==0.28.*
+pytest==8.3.*
