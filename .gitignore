@@ -1,0 +1,84 @@
+# =====================================================================
+# Environment & Secrets (NEVER COMMIT)
+# =====================================================================
+.env
+.env.*
+!.env.example
+secrets.h
+**/secrets.h
+pwfile
+**/pwfile
+*.keystore
+*.jks
+
+# =====================================================================
+# Python & Virtual Environments
+# =====================================================================
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# =====================================================================
+# AI Model Weights & Artifacts
+# =====================================================================
+agent/model/
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# =====================================================================
+# Audio Recordings (Allow only short automated pytest fixtures)
+# =====================================================================
+*.wav
+*.flac
+*.ogg
+*.m4a
+!tests/fixtures/*.wav
+
+# =====================================================================
+# Logs & Runtime Data
+# =====================================================================
+*.log
+mosquitto/data/*
+mosquitto/log/*
+!mosquitto/data/.gitkeep
+!mosquitto/log/.gitkeep
+
+# =====================================================================
+# Android & Gradle
+# =====================================================================
+android/local.properties
+local.properties
+.gradle/
+android/.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# =====================================================================
+# IDEs & OS Metadata
+# =====================================================================
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
