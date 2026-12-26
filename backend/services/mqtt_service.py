@@ -463,7 +463,7 @@ class MQTTService:
         if fan is None or (fan.speed or 0) > 0:
             return
 
-        users = db.scalars(select(User).where(User.is_active.is_(True))).all()
+        users = db.scalars(select(User).where(User.is_active == True)).all()  # noqa: E712
         for u in users:
             active_existing = db.scalar(
                 select(PendingSuggestion).where(
@@ -496,7 +496,7 @@ class MQTTService:
         if yard_light is None or yard_light.status == "on":
             return
 
-        users = db.scalars(select(User).where(User.is_active.is_(True))).all()
+        users = db.scalars(select(User).where(User.is_active == True)).all()  # noqa: E712
         for u in users:
             active_existing = db.scalar(
                 select(PendingSuggestion).where(

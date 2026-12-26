@@ -262,7 +262,7 @@ class BackendHomeService(HomeActionPort):
 
     def list_alarms(self, user_id: Optional[int] = None) -> List[AlarmSnapshot]:
         with SessionLocal() as db:
-            stmt = select(Alarm).where(Alarm.enabled.is_(True)).order_by(Alarm.time.asc())
+            stmt = select(Alarm).where(Alarm.enabled == True).order_by(Alarm.time.asc())  # noqa: E712
             if user_id is not None:
                 stmt = stmt.where((Alarm.user_id == user_id) | (Alarm.user_id.is_(None)))
             rows = db.scalars(stmt).all()
