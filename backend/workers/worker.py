@@ -120,7 +120,7 @@ def run_alarm_tick_once(
     with SessionLocal() as db:
         candidates = db.scalars(
             select(Alarm).where(
-                Alarm.enabled.is_(True),
+                Alarm.enabled == True,  # noqa: E712 (SQL Server BIT yêu cầu '= 1', không hỗ trợ 'IS 1')
                 Alarm.time == current_hhmm,
             )
         ).all()
